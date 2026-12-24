@@ -1,0 +1,302 @@
+
+/* =========================================
+   VAXCARE ACCOUNT REGISTRATION
+========================================= */
+
+.account-register-body {
+    min-height: 100vh;
+    margin: 0;
+    background: #0b1220;
+    color: #e2e8f0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.account-register-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+}
+
+.account-register-layout {
+    width: 100%;
+    max-width: 1120px;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    overflow: hidden;
+    border: 1px solid #293950;
+    border-radius: 20px;
+    background: #172338;
+    box-shadow: 0 25px 70px rgba(0,0,0,.25);
+}
+
+/* LEFT PANEL */
+
+.account-register-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 48px 38px;
+    background:
+        radial-gradient(circle at 10% 90%, rgba(15,157,138,.17), transparent 45%),
+        linear-gradient(145deg, #10233c, #10313b);
+}
+
+.account-register-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f8fafc;
+    text-decoration: none;
+}
+
+.account-register-brand-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #2563eb, #0f9d8a);
+    color: white;
+    font-size: 21px;
+}
+
+.account-register-brand strong {
+    display: block;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.account-register-brand small {
+    display: block;
+    color: #a5b4c9;
+    font-size: 12px;
+}
+
+.account-register-info-content {
+    margin: 45px 0;
+}
+
+.account-register-eyebrow {
+    display: block;
+    margin-bottom: 18px;
+    color: #8ce3d1;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.account-register-info h1 {
+    color: #f8fafc;
+    font-size: clamp(30px, 3vw, 39px);
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+.account-register-info-content p {
+    color: #bdcadd;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.account-register-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 28px;
+}
+
+.account-register-benefits div {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #e2e8f0;
+    font-size: 13px;
+}
+
+.account-register-benefits i {
+    color: #80dfc1;
+    font-size: 18px;
+}
+
+.account-register-bottom {
+    color: #8196ad;
+    font-size: 12px;
+}
+
+/* RIGHT FORM PANEL */
+
+.account-register-form-panel {
+    padding: 45px 48px;
+    background: #182538;
+}
+
+.account-register-heading {
+    margin-bottom: 28px;
+}
+
+.account-register-heading .eyebrow {
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.account-register-heading h2 {
+    color: #f1f5f9;
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.account-register-heading p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* FORM FIELDS */
+
+.account-register-form .form-label {
+    display: block;
+    margin-bottom: 7px;
+    color: #e2e8f0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.account-register-form .form-control {
+    min-height: 43px;
+    padding: 10px 13px;
+    border: 1px solid #34445c;
+    border-radius: 8px;
+    background: #101c30;
+    color: #e2e8f0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.account-register-form .form-control:focus {
+    border-color: #60a5fa;
+    background: #101c30;
+    color: #fff;
+    box-shadow: 0 0 0 3px rgba(96,165,250,.12);
+}
+
+.account-register-form .form-control::placeholder {
+    color: #8192aa;
+}
+
+.account-register-form .form-control.is-invalid {
+    border-color: #ef4444;
+}
+
+.account-register-form .text-danger {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+/* SUBMIT BUTTON */
+
+.account-register-form .btn-primary {
+    min-height: 44px;
+    border: none;
+    border-radius: 8px;
+    background: #60a5fa;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.account-register-form .btn-primary:hover {
+    background: #3b82f6;
+}
+
+/* FOOTER */
+
+.account-register-footer {
+    margin-top: 24px;
+    color: #94a3b8;
+    font-size: 13px;
+    text-align: center;
+}
+
+.account-register-footer a {
+    color: #60a5fa;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.account-register-footer a:hover {
+    color: #93c5fd;
+}
+
+/* THEME BUTTON */
+
+.account-register-body .auth-theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .account-register-page {
+        padding: 22px;
+    }
+
+    .account-register-layout {
+        max-width: 650px;
+        grid-template-columns: 1fr;
+    }
+
+    .account-register-info {
+        padding: 30px;
+    }
+
+    .account-register-info-content {
+        margin: 30px 0 10px;
+    }
+
+    .account-register-info h1 {
+        font-size: 30px;
+    }
+
+    .account-register-bottom {
+        display: none;
+    }
+
+    .account-register-form-panel {
+        padding: 35px 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .account-register-page {
+        padding: 12px;
+    }
+
+    .account-register-info {
+        padding: 25px 22px;
+    }
+
+    .account-register-info h1 {
+        font-size: 26px;
+    }
+
+    .account-register-form-panel {
+        padding: 30px 22px;
+    }
+
+    .account-register-heading h2 {
+        font-size: 25px;
+    }
+}
